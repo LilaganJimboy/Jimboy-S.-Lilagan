@@ -9,7 +9,7 @@ def format_phone_number(phone):
     return formatted
 
 
-# 2. Formatting (Receipt)
+# 2. Formatting 
 item = "Book"
 price = 15.99
 quantity = 2
@@ -33,16 +33,16 @@ def mask_credit_card(card_number):
 
 # --- Example Tests ---
 
-# Task 1
+print("TASK 1: Slicing & Methods")
 print(format_phone_number(" 555-123-4567 "))  # Output: (555) 123-4567
 
-# Task 2
+print("\nTASK 2: Formatting")
 print(receipt)  # Output: 2 x Book @ $15.99 ea. = $31.98
 
-# Task 3
+print("\nTASK 3: Validation & Search: ")
 print(is_valid_username("User123"))   # True
 print(is_valid_username("usr"))       # False (too short)
 print(is_valid_username("user_name")) # False (not alphanumeric)
 
-# Task 4
+print("\nTASK 4: Complex Manipulation")
 print(mask_credit_card("1234567812345670"))  # Output: ************5670
