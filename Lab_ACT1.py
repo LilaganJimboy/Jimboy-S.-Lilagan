@@ -24,18 +24,19 @@ def setup_application(app_name, version, **kwargs):
 
 # --- Example Tests ---
 
-# Task 1
-print(count_vowels("Programming is fun!"))  # Output: 5
+print("TASK 1: Basic Function")
+word = "Programming is fun!"
+print(f"There are {count_vowels(word)} vowels in '{word}'")  # Output: 5
 
-# Task 2
+print("\nTASK 2: Default & Keyword Arguments")
 make_shirt()  # Uses default values
 make_shirt("Medium", "Keep Coding!")  # Custom values
 
-# Task 3
-print(merge_strings("Hello", "world!", "This", "is", "Python."))  
+print("\nTASK 3: *args Practice") 
+print(merge_strings("Hello", "Sekai!", "This", "is", "ZA WARUDO!."))  
 # Output: "Hello world! This is Python."
 
-# Task 4
+print("\nTASK 4: **kwargs Practice (CLI Simulation)")
 app_config = setup_application("MyApp", "1.0", debug=True, port=3000, environment="production")
 print(app_config)
 # Output: {'app_name': 'MyApp', 'version': '1.0', 'debug': True, 'port': 3000, 'environment': 'production'}
